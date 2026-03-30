@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Retro Snake Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-box">
+        <div class="header">
+            <h2>Snake Game</h2>
+            <p>Skor: <span id="score">0</span></p>
+        </div>
+        <canvas id="snakeCanvas"></canvas>
+        <div class="controls">
+            <button onclick="changeDir('UP')">UP</button>
+            <div class="mid-ctrl">
+                <button onclick="changeDir('LEFT')">LEFT</button>
+                <button onclick="changeDir('RIGHT')">RIGHT</button>
+            </div>
+            <button onclick="changeDir('DOWN')">DOWN</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
